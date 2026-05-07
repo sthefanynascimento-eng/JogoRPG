@@ -48,7 +48,7 @@ button
 .btn:hover
 {
     background-color: rgb(255, 0, 0);
-    color: white;
+    color: rgb(255, 255, 255)
 }
 .quadrado
 {
